@@ -6,4 +6,5 @@
 2. git clone
 3. cd nodejs-webapi-mysql
 4. npm install
-5. npm start
+5. copie .env.example como .env
+6. npm start
