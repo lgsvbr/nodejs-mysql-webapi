@@ -1,4 +1,4 @@
-# webapi-mysql
+# nodejs-webapi-mysql
 
 ## Como executar
 
